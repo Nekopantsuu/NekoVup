@@ -16,7 +16,7 @@ $tools = @(
     @{
         Name = 'ffmpeg'
         Version = '8.1.2'
-        Url = 'https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-8.1.2-essentials_build.zip'
+        Url = 'https://github.com/GyanD/codexffmpeg/releases/download/8.1.2/ffmpeg-8.1.2-essentials_build.zip'
         Sha256 = 'DB580001CAA24AC104C8CB856CD113A87B0A443F7BDF47D8C12B1D740584A2EC'
         # 압축 안 경로 → tools\ffmpeg\ 안 경로. ffplay는 쓰지 않아 뺀다.
         Files = @{
