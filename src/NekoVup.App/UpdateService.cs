@@ -14,7 +14,7 @@ namespace NekoVup.App;
 /// </summary>
 public sealed class UpdateService
 {
-    public const string RepoUrl = "https://github.com/TTOGEARII/NekoVup";
+    public const string RepoUrl = "https://github.com/Nekopantsuu/NekoVup";
     private const string ExeName = "NekoVup";
 
     private readonly UpdateManager _manager = new(new GithubSource(RepoUrl, null, false));

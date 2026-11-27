@@ -21,7 +21,7 @@ public static class RealBasicVsr
     /// <summary>차례로 시도한다: 우리 릴리스(models) → OpenMMLab 모델 저장소(원본). 둘 다 같은 파일이다 (해시로 확인).</summary>
     public static readonly Uri[] WeightsUrls =
     [
-        new("https://github.com/TTOGEARII/NekoVup/releases/download/models/" + WeightsFileName),
+        new("https://github.com/Nekopantsuu/NekoVup/releases/download/models/" + WeightsFileName),
         new("https://download.openmmlab.com/mmediting/restorers/real_basicvsr/realbasicvsr_c64b20_1x30x8_lr5e-5_150k_reds_20211104-52f77c2c.pth"),
     ];
 

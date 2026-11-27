@@ -25,7 +25,7 @@ if (Test-Path $publish) { Remove-Item $publish -Recurse -Force }
 & (Join-Path $PSScriptRoot 'publish-app.ps1') -Output $publish -Version $Version
 
 vpk pack -u NekoVup -v $Version -r win-x64 -p $publish -e NekoVup.exe -o $Output `
-    --packTitle 'NekoVup' --packAuthors 'TTOGEARII' --shortcuts 'Desktop,StartMenuRoot' `
+    --packTitle 'NekoVup' --packAuthors 'Nekopantsuu' --shortcuts 'Desktop,StartMenuRoot' `
     --icon (Join-Path $root 'src\NekoVup.App\app.ico') --splashImage (Join-Path $root 'assets\splash-setup.png')
 if ($LASTEXITCODE -ne 0) { throw "설치 파일 만들기 실패 (종료 코드 $LASTEXITCODE)" }
 

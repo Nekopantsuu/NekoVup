@@ -38,7 +38,7 @@ jobs:
       # 태그 이름·버전·토큰은 명령 줄에 바로 끼워 넣지 않고 환경 변수로 넘긴다 (태그 이름에 든 글자가 명령으로 읽히지 않게).
       - name: Download previous releases (for delta updates)
         shell: pwsh
-        run: vpk download github --repoUrl https://github.com/TTOGEARII/NekoVup --token $env:GH_TOKEN
+        run: vpk download github --repoUrl https://github.com/Nekopantsuu/NekoVup --token $env:GH_TOKEN
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -51,7 +51,7 @@ jobs:
 
       - name: Upload to GitHub Release
         shell: pwsh
-        run: vpk upload github --repoUrl https://github.com/TTOGEARII/NekoVup --publish --releaseName "NekoVup v$env:VERSION" --tag $env:TAG --token $env:GH_TOKEN
+        run: vpk upload github --repoUrl https://github.com/Nekopantsuu/NekoVup --publish --releaseName "NekoVup v$env:VERSION" --tag $env:TAG --token $env:GH_TOKEN
         env:
           VERSION: ${{ steps.ver.outputs.version }}
           TAG: ${{ github.ref_name }}

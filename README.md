@@ -8,7 +8,7 @@
 
 ## 설치
 
-[Releases](https://github.com/TTOGEARII/NekoVup/releases/latest)에서 **`NekoVup-win-Setup.exe`** 를 받아 실행하면 끝입니다.
+[Releases](https://github.com/Nekopantsuu/NekoVup/releases/latest)에서 **`NekoVup-win-Setup.exe`** 를 받아 실행하면 끝입니다.
 관리자 권한 없이 설치되고, 바탕 화면과 시작 메뉴에 바로 가기가 생깁니다.
 
 - **업데이트**: 새 버전이 나오면 프로그램 아래쪽 상태 줄에 업데이트 단추가 뜹니다. 누르면 내려받아 적용하고 다시 시작합니다.
